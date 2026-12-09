@@ -8,10 +8,14 @@ Get the newest version from **[Releases](../../releases/latest)**:
 
 | File | What it is |
 |---|---|
-| `Althea-Editor-<version>.zip` | The Althea Editor, a game editor and engine, with the Althea language it needs |
-| `Althea-Language-<version>.zip` | The Althea language on its own |
+| `Althea-Editor-<version>.zip` | Windows: the Althea Editor, a game editor and engine, with the Althea language it needs |
+| `Althea-Language-<version>.zip` | Windows: the Althea language on its own |
+| `Althea-Language-<version>-linux-x64.tar.gz` | Linux (x86-64): the Althea language |
+| `Althea-Language-<version>-mac-arm64.tar.gz` | Mac (Apple Silicon, macOS 12+): the Althea language, preview |
 
-Windows 10/11 (64-bit). Unzip, then run `install.ps1`. The guides are included in each download.
+Windows 10/11 (64-bit): unzip, then run `install.ps1`.
+Linux and Mac: unpack, then run `./install.sh` in the Althea folder (no sudo).
+The guides are included in each download.
 Installed copies tell you when a new version is out (`althea update`).
 
 The **Althea IDE** is coming soon.
