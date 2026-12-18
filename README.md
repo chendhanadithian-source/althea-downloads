@@ -6,6 +6,9 @@ Website: **https://arctecnologies.com**
 
 Get the newest version from **[Releases](../../releases/latest)**:
 
+**Althea 2.0.0 is out for Windows** ([v2.0.0](../../releases/tag/v2.0.0)). On **Linux and Mac**, use
+**Althea 1.0.0** ([v1.0.0](../../releases/tag/v1.0.0)) for now; their 2.0 builds will follow.
+
 | File | What it is |
 |---|---|
 | `Althea-Editor-<version>.zip` | Windows: the Althea Editor, a game editor and engine, with the Althea language it needs |
