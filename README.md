@@ -6,8 +6,8 @@ Website: **https://arctecnologies.com**
 
 Get the newest version from **[Releases](../../releases/latest)**:
 
-**Althea 2.0.0 is out for Windows** ([v2.0.0](../../releases/tag/v2.0.0)). On **Linux and Mac**, use
-**Althea 1.0.0** ([v1.0.0](../../releases/tag/v1.0.0)) for now; their 2.0 builds will follow.
+**Althea 2.0.1 is out for Windows and Linux** ([v2.0.1](../../releases/tag/v2.0.1)). On a **Mac**, use
+**Althea 1.0.0** ([v1.0.0](../../releases/tag/v1.0.0)) for now; its 2.0 build will follow.
 
 | File | What it is |
 |---|---|
